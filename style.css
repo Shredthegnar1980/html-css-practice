@@ -1,0 +1,49 @@
+
+:root{
+    --tg:#06A77D;
+    --text: #052F5F;
+    --goldensand: #D5C67A;
+    --goldenorange: #F1A208;
+}
+
+
+
+body{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+    background-color:var(--tg);
+    color: var(--text);
+    margin: 200px;
+    text-align:center;
+}
+
+h1{
+    background-color:var(--goldensand);
+}
+
+p,ul,ol,table{
+    max-width: 600px;
+    margin: 0 auto 1em;
+    text-align: left;
+}
+
+table{
+    background-color: var(--goldenorange);
+    color:aqua;
+    width: 60%;
+}
+
+th, td{
+    background-color: red;
+    border: 1px solid white;
+}
+
+a{
+    color:chocolate;
+}
+a:hover {
+    color:darkkhaki;
+}
+
+img{
+    width:400px;
+}
